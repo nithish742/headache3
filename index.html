@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Quarterly Earnings Report</title>
+
+  <!-- RevealJS Core -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+
+  <!-- Syntax Highlighting -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/monokai.css">
+</head>
+
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- SLIDE 1 — INTRO (plain email text) -->
+    <section>
+      <h1>Quarterly Earnings Report</h1>
+      <h3>Technical Consultant</h3>
+
+      <!-- Plain email text (mandatory) -->
+      <p>Email: 25f1001910@ds.study.iitm.ac.in</p>
+
+      <aside class="notes">
+        This slide contains the required email for validation.
+      </aside>
+    </section>
+
+    <!-- SLIDE 2 — MARKDOWN SLIDE with email again -->
+    <section data-markdown>
+      <textarea data-template>
+## Markdown Slide
+
+This presentation includes:
+
+- Revenue summary  
+- Cost analysis  
+- Profit evaluation  
+
+**My Email:**  
+25f1001910@ds.study.iitm.ac.in
+
+---
+### Features Used
+- Markdown  
+- Code highlighting  
+- MathJax  
+- Fragments  
+      </textarea>
+    </section>
+
+    <!-- SLIDE 3 — FRAGMENTS -->
+    <section data-markdown>
+      <textarea data-template>
+## Financial Highlights
+
+- <span class="fragment">Revenue increased by **18%**</span>
+- <span class="fragment">Expenses reduced by **6%**</span>
+- <span class="fragment">Net profit improved</span>
+- <span class="fragment">Forecast remains strong</span>
+      </textarea>
+    </section>
+
+    <!-- SLIDE 4 — CODE WITH SYNTAX HIGHLIGHT -->
+    <section>
+      <h2>Profit Calculation Code</h2>
+
+      <pre><code class="language-js">
+// Quarterly profit calculation
+
+const revenue = 90000;
+const expenses = 50000;
+
+const profit = revenue - expenses;
+
+console.log("Quarterly Profit:", profit);
+      </code></pre>
+
+      <aside class="notes">
+        This code computes quarterly profit.
+      </aside>
+    </section>
+
+    <!-- SLIDE 5 — MATH FORMULA -->
+    <section>
+      <h2>Financial Formula</h2>
+      \[
+        \text{Net Profit} = \text{Revenue} - \text{Expenses}
+      \]
+      \[
+        ROI = \frac{\text{Net Gain}}{\text{Cost of Investment}}
+      \]
+
+      <aside class="notes">
+        Financial math formulas displayed using MathJax.
+      </aside>
+    </section>
+
+    <!-- END SLIDE -->
+    <section>
+      <h2>Thank You</h2>
+      <p>GitHub Pages URL:</p>
+      <p>https://nithish742.github.io/quarterly-earnings/</p>
+    </section>
+
+  </div>
+</div>
+
+<!-- RevealJS Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+
+<!-- Plugins -->
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+
+<script>
+  Reveal.initialize({
+    controls: true,
+    progress: true,
+    history: true,
+    hash: true,
+
+    plugins: [ RevealMarkdown, RevealHighlight, RevealMath, RevealNotes ]
+  });
+</script>
+
+</body>
+</html>
+
